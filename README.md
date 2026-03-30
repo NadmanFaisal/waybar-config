@@ -22,3 +22,6 @@ Before installing these dotfiles, ensure your system has the required base packa
 ---
 
 ## Installation
+```
+git clone https://github.com/NadmanFaisal/waybar-config.git ~/.config/waybar
+```
